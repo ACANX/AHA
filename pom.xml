@@ -86,13 +86,13 @@
         <javafx.platform>unsupported</javafx.platform>
         <jackson.version>3.3.0</jackson.version>
         <picocli.version>4.7.7</picocli.version>
-        <jline.version>4.7.0</jline.version>
+        <jline.version>4.7.1</jline.version>
         <sqlite.version>3.54.1.0</sqlite.version>
         <slf4j.version>2.0.20</slf4j.version>
         <log4j.version>2.26.1</log4j.version>
         <junit.version>6.1.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
         <testfx.version>4.0.18</testfx.version>
 
         <!--
@@ -110,7 +110,7 @@
         <!-- 单体 fat jar（issue #200）：本阶段与 assembly 并存，两者产物互不影响 -->
         <shade.plugin.version>3.6.2</shade.plugin.version>
         <!-- 版本占位符解析插件（CI-friendly versions），交 Dependabot 跟踪 -->
-        <flatten.plugin.version>1.9.0</flatten.plugin.version>
+        <flatten.plugin.version>1.10.0</flatten.plugin.version>
         <!-- 原生镜像（试验性）：两套平行管线——桌面端 aha-desktop-native（见
              Docs/Design/DesktopNativeDesign.md）与 CLI aha-cli-native（见
              Docs/Design/CliNativeDesign.md） -->
